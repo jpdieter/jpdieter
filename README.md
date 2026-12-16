@@ -1,7 +1,7 @@
 
 ## About Me
 
-I'm a Computer Science student at Oregon State University, pursuing a post-baccalaureate B.S. in Computer Science (expected 2027, GPA: 3.5).
+I'm a Computer Science student at Oregon State University, pursuing a post-baccalaureate B.S. in Computer Science (expected 2027, GPA: 3.62).
 
 After more than 10 years in enterprise IT, I'm transitioning into software engineering, with a focus on backend development, full-stack applications, and software testing.
 
