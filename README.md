@@ -1,21 +1,31 @@
-
 ## About Me
 
-I'm a Computer Science student at Oregon State University, pursuing a post-baccalaureate B.S. in Computer Science (expected 2027, GPA: 3.62).
+I'm a post-baccalaureate Computer Science student at Oregon State
+University (expected graduation: Summer 2027, GPA: 3.62/4.00).
 
-After more than 10 years in enterprise IT, I'm transitioning into software engineering, with a focus on backend development, full-stack applications, and software testing.
+I've been admitted to OSU's Accelerated Master's Platform (AMP)
+and plan to pursue an M.S. in Computer Science.
+
+My background includes over 10 years in enterprise IT, with my
+current focus on software engineering, backend development,
+and automated software testing.
 
 ### Current Project
 
-**[MountainScore](https://mountainscore.com)** — A live mountain recreation decision platform that integrates weather, air quality, wildfire activity, road conditions, and other environmental data to evaluate conditions across 175 destinations in 32 regions.
+[**MountainScore**](https://mountainscore.com) — A live mountain
+recreation conditions platform that integrates weather, air quality,
+wildfire activity, road conditions, and other environmental data
+across 175 destinations in 32 regions.
 
-The web platform is live, and I'm currently developing a companion mobile application.
+I'm currently developing a companion mobile application.
 
 - **Web:** JavaScript, React, Vite, Node.js, Express, PostgreSQL
 - **Mobile (in development):** TypeScript, React Native, Expo
 - **Testing:** Node.js test runner, Playwright
 
-My work focuses on designing and refining scoring logic, integrating external data sources, validating application behavior, and testing and debugging implementations.
+My work includes designing scoring logic, integrating external
+data sources, validating application behavior, and debugging
+implementations.
 
 ### Technical Skills
 
@@ -24,6 +34,15 @@ My work focuses on designing and refining scoring logic, integrating external da
 - **Databases:** PostgreSQL, MongoDB
 - **Testing & Tools:** Playwright, Git, GitHub Actions, Linux
 
+### Research Interests
+
+- Software engineering
+- AI-assisted software development
+- Automated software testing
+- Software reliability and developer tools
+
 ### Career Interests
 
-I'm seeking US-remote software engineering, backend development, and QA automation opportunities, including internships and early-career positions.
+I'm interested in remote software engineering, backend development,
+and software test automation opportunities, including internships
+and early-career positions.
