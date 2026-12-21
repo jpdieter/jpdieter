@@ -40,5 +40,3 @@ The web platform is live, with a companion iOS and Android application currently
 ## Career Interests
 
 Interested in fully remote opportunities in software engineering, backend development, and software test automation.
-
-[LinkedIn](https://www.linkedin.com/in/justindieter/) | [MountainScore](https://mountainscore.com)
